@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-17T16:50:59 IST" name="Default suite" finished-at="2025-07-17T16:51:02 IST" duration-ms="3125">
+    <groups>
+    </groups>
+    <test started-at="2025-07-17T16:50:59 IST" name="Default test" finished-at="2025-07-17T16:51:02 IST" duration-ms="3125">
+      <class name="com.MeasureThresholdTime">
+        <test-method signature="timeMeasures()[pri:0, instance:com.MeasureThresholdTime@5d0a1059]" started-at="2025-07-17T16:50:59 IST" name="timeMeasures" finished-at="2025-07-17T16:51:02 IST" duration-ms="3066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- timeMeasures -->
+      </class> <!-- com.MeasureThresholdTime -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
